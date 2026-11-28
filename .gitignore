@@ -1,11 +1,5 @@
 .env
 venv/
+*.db
+uploads/
 __pycache__/
-*.db
-.env
-venv/
-*.db
-
-.env
-venv/
-*.db
